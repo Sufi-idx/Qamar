@@ -1,0 +1,16 @@
+{
+  "name": "Qamar — Habits, Tasks & Journal",
+  "short_name": "Qamar",
+  "description": "Your night sky of days. Habits, tasks, journal, goals — your day waxes like the moon.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0A0E1E",
+  "theme_color": "#0A0E1E",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
